@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dominio Muebles | Cocinas, Placares y Muebles a Medida</title>
+<meta name="description" content="Fabricamos muebles a medida en melamina: cocinas, placares y proyectos personalizados en Córdoba. Presupuesto por WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body { margin:0; font-family: 'Poppins', sans-serif; background:#111; color:#fff; }
+header { position:sticky; top:0; z-index:10; background:#000; padding:15px; text-align:center; border-bottom:1px solid #222; }
+header img { height:70px; object-fit:contain; }
+nav { margin-top:10px; }
+nav a { color:#fff; margin:0 12px; text-decoration:none; font-weight:500; }
+.hero { height:90vh; background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('hero.jpg') center/cover; display:flex; align-items:center; justify-content:center; text-align:center; flex-direction:column; }
+.hero h1 { font-size:3em; margin:0 0 10px; }
+.hero p { max-width:600px; }
+.cta { margin-top:20px; background:#c79a3b; color:#000; padding:15px 25px; border-radius:30px; text-decoration:none; font-weight:700; display:inline-block; }
+.section { padding:60px 20px; text-align:center; }
+.cards { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.card { background:#222; padding:20px; border-radius:15px; width:300px; box-shadow:0 0 10px rgba(0,0,0,0.5); }
+.card img { width:100%; border-radius:10px; }
+.card a { display:inline-block; margin-top:10px; background:#25D366; padding:10px 15px; border-radius:20px; color:#fff; text-decoration:none; }
+.grid { display:flex; flex-wrap:wrap; gap:15px; justify-content:center; }
+.grid img { width:300px; border-radius:10px; }
+.testimonials { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.testimonial { background:#1a1a1a; padding:20px; border-radius:10px; width:300px; font-size:0.9em; }
+.form input, .form textarea { width:100%; padding:10px; margin:10px 0; border:none; border-radius:5px; }
+.form button { background:#c79a3b; border:none; padding:12px 20px; font-weight:700; border-radius:20px; }
+.whatsapp { position:fixed; bottom:20px; right:20px; background:#25D366; color:#fff; padding:15px 20px; border-radius:50px; text-decoration:none; font-weight:bold; }
+footer { background:#000; text-align:center; padding:20px; font-size:0.8em; }
+
+
+/* ANIMACIONES Y EFECTOS PREMIUM */
+.hero h1, .hero p, .cta { opacity:0; transform:translateY(20px); animation:fadeUp 1s ease forwards; }
+.hero p { animation-delay:0.3s; }
+.cta { animation-delay:0.6s; }
+
+@keyframes fadeUp {
+  to { opacity:1; transform:translateY(0); }
+}
+
+nav a:hover { color:#c79a3b; }
+
+.card:hover {
+  transform:translateY(-10px);
+  transition:0.3s;
+  box-shadow:0 10px 25px rgba(0,0,0,0.8);
+}
+
+.cta:hover {
+  background:#e0b85a;
+  transform:scale(1.05);
+  transition:0.3s;
+}
+
+.grid img {
+  transition:0.3s;
+}
+
+.grid img:hover {
+  transform:scale(1.05);
+}
+
+.whatsapp:hover {
+  transform:scale(1.1);
+  transition:0.3s;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo.png" alt="Dominio Muebles Logo" style="background:#fff; padding:5px; border-radius:8px;">
+<nav>
+<a href="#productos">Productos</a>
+<a href="#galeria">Trabajos</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section class="hero">
+<img src="logo.png" alt="Dominio Muebles" style="width:220px; margin-bottom:20px; background:#fff; padding:8px; border-radius:10px;">
+<h1>Muebles a medida en melamina</h1>
+<p>Cocinas, placares y proyectos personalizados con terminaciones profesionales en Córdoba.</p>
+<a class="cta" href="https://wa.me/5493510000000" target="_blank">Pedir presupuesto por WhatsApp</a>
+</section>
+
+<section class="section" id="productos">
+<h2>Qué hacemos</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb3">
+<h3>Cocinas</h3>
+<p>Diseño y fabricación completa</p>
+<a href="https://wa.me/5493510000000" target="_blank">Consultar</a>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6">
+<h3>Placares</h3>
+<p>Interiores optimizados</p>
+<a href="https://wa.me/5493510000000" target="_blank">Consultar</a>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf">
+<h3>A medida</h3>
+<p>Soluciones personalizadas</p>
+<a href="https://wa.me/5493510000000" target="_blank">Consultar</a>
+</div>
+</div>
+</section>
+
+<section class="section" id="galeria">
+<h2>Trabajos reales</h2>
+<p>Algunos de nuestros trabajos reales</p>
+<div class="grid">
+<img src="hero.jpg">
+<img src="hero.jpg">
+<img src="hero.jpg">
+</div>
+</section>
+
+<section class="section">
+<h2>Clientes satisfechos</h2>
+<div class="testimonials">
+<div class="testimonial">Excelente trabajo, súper prolijo y cumplió tiempos.</div>
+<div class="testimonial">La cocina quedó increíble, muy recomendable.</div>
+<div class="testimonial">Calidad y diseño, volvería a contratar.</div>
+</div>
+</section>
+
+<section class="section" id="contacto">
+<h2>Pedí tu presupuesto</h2>
+<div class="form">
+<input type="text" placeholder="Nombre">
+<input type="text" placeholder="Teléfono">
+<textarea placeholder="Qué mueble necesitás"></textarea>
+<button>Enviar consulta</button>
+</div>
+<p>📍 Córdoba, Argentina</p>
+</section>
+
+<a class="whatsapp" href="https://wa.me/5493515103433" target="_blank">WhatsApp</a>
+
+<footer>
+<p>© 2026 Dominio Muebles | Carpintería en melamina</p>
+</footer>
+
+</body>
+</html>
